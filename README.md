@@ -36,6 +36,7 @@ public/
 ```
 
 ## 🧭 Next Steps
+
 - Connect a real backend (Node/Express or Firebase)
 - Persist cart & orders (localStorage / DB)
 - Add search, filters, categories

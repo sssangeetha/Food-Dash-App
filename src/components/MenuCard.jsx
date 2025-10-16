@@ -17,4 +17,5 @@ export default function MenuCard({ item }) {
       </div>
     </div>
   )
+  
 }
